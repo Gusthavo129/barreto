@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="resultado"></p>
+
+    <script>
+        let a = 10;
+        let b = '10';
+        let mensagem;
+
+        if (a == b) {
+            mensagem = 'valores iguais';
+        }
+        else {
+            mensagem = 'valores diferentes';
+        }
+
+        document.getElementById('resultado').textContent = mensagem;
+
+    </script>
+</body>
+</html>
